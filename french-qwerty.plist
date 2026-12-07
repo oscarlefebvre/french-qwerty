@@ -16,18 +16,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>âgée</string>
-		<key>shortcut</key>
-		<string>agee</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>âgées</string>
-		<key>shortcut</key>
-		<string>agees</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>aînée</string>
 		<key>shortcut</key>
 		<string>ainee</string>
@@ -508,12 +496,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>Corée</string>
-		<key>shortcut</key>
-		<string>coree</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>corvée</string>
 		<key>shortcut</key>
 		<string>corvee</string>
@@ -754,18 +736,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>dorée</string>
-		<key>shortcut</key>
-		<string>doree</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>dorées</string>
-		<key>shortcut</key>
-		<string>dorees</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>dragée</string>
 		<key>shortcut</key>
 		<string>dragee</string>
@@ -907,18 +877,6 @@
 		<string>épicées</string>
 		<key>shortcut</key>
 		<string>epicees</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>épopée</string>
-		<key>shortcut</key>
-		<string>epopee</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>épopées</string>
-		<key>shortcut</key>
-		<string>epopees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1123,18 +1081,6 @@
 		<string>fumées</string>
 		<key>shortcut</key>
 		<string>fumees</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>fusée</string>
-		<key>shortcut</key>
-		<string>fusee</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>fusées</string>
-		<key>shortcut</key>
-		<string>fusees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2233,18 +2179,6 @@
 		<string>têtes</string>
 		<key>shortcut</key>
 		<string>tetes</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>tournée</string>
-		<key>shortcut</key>
-		<string>tournee</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>tournées</string>
-		<key>shortcut</key>
-		<string>tournees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>

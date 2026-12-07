@@ -3,8 +3,6 @@
 # Ordre alphabétique du mot sans accent. Règles : voir README.md
 activité
 activités
-âgée
-âgées
 aînée
 aînées
 aisée
@@ -85,7 +83,6 @@ conçus
 contrée
 contrées
 coordonnées
-Corée
 corvée
 corvées
 créée
@@ -126,8 +123,6 @@ difficulté
 difficultés
 donnée
 données
-dorée
-dorées
 dragée
 dragées
 durée
@@ -152,8 +147,6 @@ envolée
 envolées
 épicée
 épicées
-épopée
-épopées
 étaient
 était
 étape
@@ -188,8 +181,6 @@ frontière
 frontières
 fumée
 fumées
-fusée
-fusées
 garçon
 garçons
 gelée
@@ -373,8 +364,6 @@ système
 systèmes
 tête
 têtes
-tournée
-tournées
 trachée
 tranchée
 tranchées
