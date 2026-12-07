@@ -2,6 +2,7 @@
 # À installer seulement si vous n'écrivez pas (ou peu) en anglais sur cet appareil :
 # « meme » deviendra toujours « même ».
 # Un mot par ligne, avec ses accents, par ordre alphabétique du mot sans accent.
+apogée
 château
 châteaux
 compréhension
@@ -14,12 +15,20 @@ différence
 différences
 élément
 éléments
+employée
+employées
 entrée
 entrées
+épée
+épées
 étude
 études
 façade
 façades
+fée
+fées
+fiancée
+fiancées
 gâteau
 gâteaux
 général
@@ -31,23 +40,31 @@ ingrédient
 ingrédients
 kilomètre
 kilomètres
+levée
+levées
 maçon
 maçons
 matinée
 matinées
+mêlée
 même
 mère
 mères
 mètre
 mètres
 Montréal
+née
 numéro
 numéros
 œuvre
 œuvres
 première
 premières
+protégée
+protégées
 provençal
+purée
+Pyrénées
 Québec
 séance
 séances

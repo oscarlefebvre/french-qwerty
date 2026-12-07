@@ -16,6 +16,54 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>âgée</string>
+		<key>shortcut</key>
+		<string>agee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>âgées</string>
+		<key>shortcut</key>
+		<string>agees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>aînée</string>
+		<key>shortcut</key>
+		<string>ainee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>aînées</string>
+		<key>shortcut</key>
+		<string>ainees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>aisée</string>
+		<key>shortcut</key>
+		<string>aisee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>aisées</string>
+		<key>shortcut</key>
+		<string>aisees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>allée</string>
+		<key>shortcut</key>
+		<string>allee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>allées</string>
+		<key>shortcut</key>
+		<string>allees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>améliorer</string>
 		<key>shortcut</key>
 		<string>ameliorer</string>
@@ -58,9 +106,51 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>apnée</string>
+		<key>shortcut</key>
+		<string>apnee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>appropriée</string>
+		<key>shortcut</key>
+		<string>appropriee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>appropriées</string>
+		<key>shortcut</key>
+		<string>appropriees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>après</string>
 		<key>shortcut</key>
 		<string>apres</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>araignée</string>
+		<key>shortcut</key>
+		<string>araignee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>araignées</string>
+		<key>shortcut</key>
+		<string>araignees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>armée</string>
+		<key>shortcut</key>
+		<string>armee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>armées</string>
+		<key>shortcut</key>
+		<string>armees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -88,9 +178,45 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>assemblée</string>
+		<key>shortcut</key>
+		<string>assemblee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>assemblées</string>
+		<key>shortcut</key>
+		<string>assemblees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>athée</string>
+		<key>shortcut</key>
+		<string>athee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>athées</string>
+		<key>shortcut</key>
+		<string>athees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>aussitôt</string>
 		<key>shortcut</key>
 		<string>aussitot</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>avancée</string>
+		<key>shortcut</key>
+		<string>avancee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>avancées</string>
+		<key>shortcut</key>
+		<string>avancees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -136,6 +262,42 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>bouchée</string>
+		<key>shortcut</key>
+		<string>bouchee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bouchées</string>
+		<key>shortcut</key>
+		<string>bouchees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bouée</string>
+		<key>shortcut</key>
+		<string>bouee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bouées</string>
+		<key>shortcut</key>
+		<string>bouees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bouffée</string>
+		<key>shortcut</key>
+		<string>bouffee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bouffées</string>
+		<key>shortcut</key>
+		<string>bouffees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>ça</string>
 		<key>shortcut</key>
 		<string>ca</string>
@@ -154,6 +316,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>carrée</string>
+		<key>shortcut</key>
+		<string>carree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>carrées</string>
+		<key>shortcut</key>
+		<string>carrees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>carrière</string>
 		<key>shortcut</key>
 		<string>carriere</string>
@@ -166,6 +340,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>censée</string>
+		<key>shortcut</key>
+		<string>censee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>censées</string>
+		<key>shortcut</key>
+		<string>censees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>cérémonie</string>
 		<key>shortcut</key>
 		<string>ceremonie</string>
@@ -175,6 +361,36 @@
 		<string>cérémonies</string>
 		<key>shortcut</key>
 		<string>ceremonies</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>chaussée</string>
+		<key>shortcut</key>
+		<string>chaussee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>chaussées</string>
+		<key>shortcut</key>
+		<string>chaussees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>cheminée</string>
+		<key>shortcut</key>
+		<string>cheminee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>cheminées</string>
+		<key>shortcut</key>
+		<string>cheminees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>chevauchée</string>
+		<key>shortcut</key>
+		<string>chevauchee</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -232,6 +448,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>compliquée</string>
+		<key>shortcut</key>
+		<string>compliquee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>compliquées</string>
+		<key>shortcut</key>
+		<string>compliquees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>conçoit</string>
 		<key>shortcut</key>
 		<string>concoit</string>
@@ -262,9 +490,69 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>contrée</string>
+		<key>shortcut</key>
+		<string>contree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>contrées</string>
+		<key>shortcut</key>
+		<string>contrees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>coordonnées</string>
+		<key>shortcut</key>
+		<string>coordonnees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>Corée</string>
+		<key>shortcut</key>
+		<string>coree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>corvée</string>
+		<key>shortcut</key>
+		<string>corvee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>corvées</string>
+		<key>shortcut</key>
+		<string>corvees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>créée</string>
+		<key>shortcut</key>
+		<string>creee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>créées</string>
+		<key>shortcut</key>
+		<string>creees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>créer</string>
 		<key>shortcut</key>
 		<string>creer</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>cuillerée</string>
+		<key>shortcut</key>
+		<string>cuilleree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>cuillerées</string>
+		<key>shortcut</key>
+		<string>cuillerees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -316,6 +604,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>denrée</string>
+		<key>shortcut</key>
+		<string>denree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>denrées</string>
+		<key>shortcut</key>
+		<string>denrees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>dernière</string>
 		<key>shortcut</key>
 		<string>derniere</string>
@@ -328,9 +628,51 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>désespérée</string>
+		<key>shortcut</key>
+		<string>desesperee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>désolée</string>
+		<key>shortcut</key>
+		<string>desolee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>désolées</string>
+		<key>shortcut</key>
+		<string>desolees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>désormais</string>
 		<key>shortcut</key>
 		<string>desormais</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>destinée</string>
+		<key>shortcut</key>
+		<string>destinee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>destinées</string>
+		<key>shortcut</key>
+		<string>destinees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>détaillée</string>
+		<key>shortcut</key>
+		<string>detaillee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>détaillées</string>
+		<key>shortcut</key>
+		<string>detaillees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -370,6 +712,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>diarrhée</string>
+		<key>shortcut</key>
+		<string>diarrhee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dictée</string>
+		<key>shortcut</key>
+		<string>dictee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dictées</string>
+		<key>shortcut</key>
+		<string>dictees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>difficulté</string>
 		<key>shortcut</key>
 		<string>difficulte</string>
@@ -391,6 +751,30 @@
 		<string>données</string>
 		<key>shortcut</key>
 		<string>donnees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dorée</string>
+		<key>shortcut</key>
+		<string>doree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dorées</string>
+		<key>shortcut</key>
+		<string>dorees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dragée</string>
+		<key>shortcut</key>
+		<string>dragee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dragées</string>
+		<key>shortcut</key>
+		<string>dragees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -454,6 +838,30 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>embardée</string>
+		<key>shortcut</key>
+		<string>embardee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>emblée</string>
+		<key>shortcut</key>
+		<string>emblee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>enchantée</string>
+		<key>shortcut</key>
+		<string>enchantee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>enchantées</string>
+		<key>shortcut</key>
+		<string>enchantees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>énergie</string>
 		<key>shortcut</key>
 		<string>energie</string>
@@ -463,6 +871,54 @@
 		<string>énergies</string>
 		<key>shortcut</key>
 		<string>energies</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>ensoleillée</string>
+		<key>shortcut</key>
+		<string>ensoleillee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>ensoleillées</string>
+		<key>shortcut</key>
+		<string>ensoleillees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>envolée</string>
+		<key>shortcut</key>
+		<string>envolee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>envolées</string>
+		<key>shortcut</key>
+		<string>envolees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>épicée</string>
+		<key>shortcut</key>
+		<string>epicee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>épicées</string>
+		<key>shortcut</key>
+		<string>epicees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>épopée</string>
+		<key>shortcut</key>
+		<string>epopee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>épopées</string>
+		<key>shortcut</key>
+		<string>epopees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -556,6 +1012,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>fatiguée</string>
+		<key>shortcut</key>
+		<string>fatiguee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fatiguées</string>
+		<key>shortcut</key>
+		<string>fatiguees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>fenêtre</string>
 		<key>shortcut</key>
 		<string>fenetre</string>
@@ -568,6 +1036,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>fessée</string>
+		<key>shortcut</key>
+		<string>fessee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fessées</string>
+		<key>shortcut</key>
+		<string>fessees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>février</string>
 		<key>shortcut</key>
 		<string>fevrier</string>
@@ -577,6 +1057,18 @@
 		<string>fiançailles</string>
 		<key>shortcut</key>
 		<string>fiancailles</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>flambée</string>
+		<key>shortcut</key>
+		<string>flambee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fournée</string>
+		<key>shortcut</key>
+		<string>fournee</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -622,6 +1114,30 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>fumée</string>
+		<key>shortcut</key>
+		<string>fumee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fumées</string>
+		<key>shortcut</key>
+		<string>fumees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fusée</string>
+		<key>shortcut</key>
+		<string>fusee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fusées</string>
+		<key>shortcut</key>
+		<string>fusees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>garçon</string>
 		<key>shortcut</key>
 		<string>garcon</string>
@@ -631,6 +1147,18 @@
 		<string>garçons</string>
 		<key>shortcut</key>
 		<string>garcons</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>gelée</string>
+		<key>shortcut</key>
+		<string>gelee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>gelées</string>
+		<key>shortcut</key>
+		<string>gelees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -646,6 +1174,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>glacée</string>
+		<key>shortcut</key>
+		<string>glacee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>glacées</string>
+		<key>shortcut</key>
+		<string>glacees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>glaçon</string>
 		<key>shortcut</key>
 		<string>glacon</string>
@@ -655,6 +1195,18 @@
 		<string>glaçons</string>
 		<key>shortcut</key>
 		<string>glacons</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>gorgée</string>
+		<key>shortcut</key>
+		<string>gorgee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>gorgées</string>
+		<key>shortcut</key>
+		<string>gorgees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -712,6 +1264,30 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>inappropriée</string>
+		<key>shortcut</key>
+		<string>inappropriee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>insensée</string>
+		<key>shortcut</key>
+		<string>insensee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>instantanée</string>
+		<key>shortcut</key>
+		<string>instantanee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>instantanées</string>
+		<key>shortcut</key>
+		<string>instantanees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>intéressant</string>
 		<key>shortcut</key>
 		<string>interessant</string>
@@ -736,6 +1312,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>jetée</string>
+		<key>shortcut</key>
+		<string>jetee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>jetées</string>
+		<key>shortcut</key>
+		<string>jetees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>journée</string>
 		<key>shortcut</key>
 		<string>journee</string>
@@ -745,6 +1333,12 @@
 		<string>journées</string>
 		<key>shortcut</key>
 		<string>journees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>lactée</string>
+		<key>shortcut</key>
+		<string>lactee</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -784,6 +1378,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>lignée</string>
+		<key>shortcut</key>
+		<string>lignee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>lumière</string>
 		<key>shortcut</key>
 		<string>lumiere</string>
@@ -793,6 +1393,18 @@
 		<string>lumières</string>
 		<key>shortcut</key>
 		<string>lumieres</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>lycée</string>
+		<key>shortcut</key>
+		<string>lycee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>lycées</string>
+		<key>shortcut</key>
+		<string>lycees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -814,6 +1426,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>marée</string>
+		<key>shortcut</key>
+		<string>maree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>marées</string>
+		<key>shortcut</key>
+		<string>marees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>matière</string>
 		<key>shortcut</key>
 		<string>matiere</string>
@@ -823,6 +1447,18 @@
 		<string>matières</string>
 		<key>shortcut</key>
 		<string>matieres</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>mausolée</string>
+		<key>shortcut</key>
+		<string>mausolee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>Méditerranée</string>
+		<key>shortcut</key>
+		<string>mediterranee</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -838,6 +1474,60 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>montée</string>
+		<key>shortcut</key>
+		<string>montee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>montées</string>
+		<key>shortcut</key>
+		<string>montees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>mosquée</string>
+		<key>shortcut</key>
+		<string>mosquee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>mosquées</string>
+		<key>shortcut</key>
+		<string>mosquees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>musée</string>
+		<key>shortcut</key>
+		<string>musee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>musées</string>
+		<key>shortcut</key>
+		<string>musees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>nausée</string>
+		<key>shortcut</key>
+		<string>nausee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>nausées</string>
+		<key>shortcut</key>
+		<string>nausees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>navrée</string>
+		<key>shortcut</key>
+		<string>navree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>nécessaire</string>
 		<key>shortcut</key>
 		<string>necessaire</string>
@@ -850,15 +1540,69 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>occupée</string>
+		<key>shortcut</key>
+		<string>occupee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>occupées</string>
+		<key>shortcut</key>
+		<string>occupees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>odyssée</string>
+		<key>shortcut</key>
+		<string>odyssee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>œil</string>
 		<key>shortcut</key>
 		<string>oeil</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>orchidée</string>
+		<key>shortcut</key>
+		<string>orchidee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>orchidées</string>
+		<key>shortcut</key>
+		<string>orchidees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>panacée</string>
+		<key>shortcut</key>
+		<string>panacee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>particulièrement</string>
 		<key>shortcut</key>
 		<string>particulierement</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>passionnée</string>
+		<key>shortcut</key>
+		<string>passionnee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>passionnées</string>
+		<key>shortcut</key>
+		<string>passionnees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>pâtée</string>
+		<key>shortcut</key>
+		<string>patee</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -871,6 +1615,30 @@
 		<string>pédaliers</string>
 		<key>shortcut</key>
 		<string>pedaliers</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>pensée</string>
+		<key>shortcut</key>
+		<string>pensee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>pensées</string>
+		<key>shortcut</key>
+		<string>pensees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>percée</string>
+		<key>shortcut</key>
+		<string>percee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>percées</string>
+		<key>shortcut</key>
+		<string>percees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -916,9 +1684,51 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>pincée</string>
+		<key>shortcut</key>
+		<string>pincee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>plongée</string>
+		<key>shortcut</key>
+		<string>plongee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>plongées</string>
+		<key>shortcut</key>
+		<string>plongees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>plutôt</string>
 		<key>shortcut</key>
 		<string>plutot</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>poignée</string>
+		<key>shortcut</key>
+		<string>poignee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>poignées</string>
+		<key>shortcut</key>
+		<string>poignees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>portée</string>
+		<key>shortcut</key>
+		<string>portee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>portées</string>
+		<key>shortcut</key>
+		<string>portees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -931,6 +1741,30 @@
 		<string>possibilités</string>
 		<key>shortcut</key>
 		<string>possibilites</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>poupée</string>
+		<key>shortcut</key>
+		<string>poupee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>poupées</string>
+		<key>shortcut</key>
+		<string>poupees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>poussée</string>
+		<key>shortcut</key>
+		<string>poussee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>poussées</string>
+		<key>shortcut</key>
+		<string>poussees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -952,9 +1786,33 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>prématurée</string>
+		<key>shortcut</key>
+		<string>prematuree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>prématurées</string>
+		<key>shortcut</key>
+		<string>prematurees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>près</string>
 		<key>shortcut</key>
 		<string>pres</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>pressée</string>
+		<key>shortcut</key>
+		<string>pressee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>pressées</string>
+		<key>shortcut</key>
+		<string>pressees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -967,6 +1825,30 @@
 		<string>prêts</string>
 		<key>shortcut</key>
 		<string>prets</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>privée</string>
+		<key>shortcut</key>
+		<string>privee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>privées</string>
+		<key>shortcut</key>
+		<string>privees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>privilégiée</string>
+		<key>shortcut</key>
+		<string>privilegiee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>privilégiées</string>
+		<key>shortcut</key>
+		<string>privilegiees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -994,6 +1876,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>raclée</string>
+		<key>shortcut</key>
+		<string>raclee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>rançon</string>
 		<key>shortcut</key>
 		<string>rancon</string>
@@ -1003,6 +1891,30 @@
 		<string>rançons</string>
 		<key>shortcut</key>
 		<string>rancons</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>randonnée</string>
+		<key>shortcut</key>
+		<string>randonnee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>randonnées</string>
+		<key>shortcut</key>
+		<string>randonnees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>rangée</string>
+		<key>shortcut</key>
+		<string>rangee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>rangées</string>
+		<key>shortcut</key>
+		<string>rangees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1090,6 +2002,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>renommée</string>
+		<key>shortcut</key>
+		<string>renommee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>rentrée</string>
+		<key>shortcut</key>
+		<string>rentree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>rentrées</string>
+		<key>shortcut</key>
+		<string>rentrees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>réponse</string>
 		<key>shortcut</key>
 		<string>reponse</string>
@@ -1126,6 +2056,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>retombées</string>
+		<key>shortcut</key>
+		<string>retombees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>réussi</string>
 		<key>shortcut</key>
 		<string>reussi</string>
@@ -1144,6 +2080,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>risée</string>
+		<key>shortcut</key>
+		<string>risee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>rivière</string>
 		<key>shortcut</key>
 		<string>riviere</string>
@@ -1156,6 +2098,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>rosée</string>
+		<key>shortcut</key>
+		<string>rosee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>salée</string>
+		<key>shortcut</key>
+		<string>salee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>salées</string>
+		<key>shortcut</key>
+		<string>salees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>santé</string>
 		<key>shortcut</key>
 		<string>sante</string>
@@ -1165,6 +2125,18 @@
 		<string>sécurité</string>
 		<key>shortcut</key>
 		<string>securite</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>sensée</string>
+		<key>shortcut</key>
+		<string>sensee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>simagrées</string>
+		<key>shortcut</key>
+		<string>simagrees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1189,6 +2161,42 @@
 		<string>sœurs</string>
 		<key>shortcut</key>
 		<string>soeurs</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>sophistiquée</string>
+		<key>shortcut</key>
+		<string>sophistiquee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>sophistiquées</string>
+		<key>shortcut</key>
+		<string>sophistiquees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>spontanée</string>
+		<key>shortcut</key>
+		<string>spontanee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>spontanées</string>
+		<key>shortcut</key>
+		<string>spontanees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>sucrée</string>
+		<key>shortcut</key>
+		<string>sucree</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>sucrées</string>
+		<key>shortcut</key>
+		<string>sucrees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1228,6 +2236,48 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>tournée</string>
+		<key>shortcut</key>
+		<string>tournee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>tournées</string>
+		<key>shortcut</key>
+		<string>tournees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>trachée</string>
+		<key>shortcut</key>
+		<string>trachee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>tranchée</string>
+		<key>shortcut</key>
+		<string>tranchee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>tranchées</string>
+		<key>shortcut</key>
+		<string>tranchees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>traversée</string>
+		<key>shortcut</key>
+		<string>traversee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>traversées</string>
+		<key>shortcut</key>
+		<string>traversees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>très</string>
 		<key>shortcut</key>
 		<string>tres</string>
@@ -1258,6 +2308,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>trophée</string>
+		<key>shortcut</key>
+		<string>trophee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>trophées</string>
+		<key>shortcut</key>
+		<string>trophees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>université</string>
 		<key>shortcut</key>
 		<string>universite</string>
@@ -1267,6 +2329,30 @@
 		<string>universités</string>
 		<key>shortcut</key>
 		<string>universites</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>vallée</string>
+		<key>shortcut</key>
+		<string>vallee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>vallées</string>
+		<key>shortcut</key>
+		<string>vallees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>veillée</string>
+		<key>shortcut</key>
+		<string>veillee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>veillées</string>
+		<key>shortcut</key>
+		<string>veillees</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1285,6 +2371,18 @@
 		<string>voilà</string>
 		<key>shortcut</key>
 		<string>voila</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>volée</string>
+		<key>shortcut</key>
+		<string>volee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>volées</string>
+		<key>shortcut</key>
+		<string>volees</string>
 	</dict>
 </array>
 </plist>
