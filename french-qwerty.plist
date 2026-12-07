@@ -940,6 +940,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>préférée</string>
+		<key>shortcut</key>
+		<string>preferee</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>préférées</string>
+		<key>shortcut</key>
+		<string>preferees</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>près</string>
 		<key>shortcut</key>
 		<string>pres</string>
