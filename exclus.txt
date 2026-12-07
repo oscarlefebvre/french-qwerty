@@ -9,6 +9,7 @@ foret           # un foret (de perceuse) / une forêt
 
 # Règle 3 : plusieurs formes accentuées courantes
 ameliore        # améliore / amélioré
+cree            # crée / créé
 fete            # fête / fêté
 hesite          # hésite / hésité
 recupere        # récupère / récupéré
