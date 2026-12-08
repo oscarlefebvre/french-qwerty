@@ -1990,6 +1990,42 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>résolu</string>
+		<key>shortcut</key>
+		<string>resolu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>résolue</string>
+		<key>shortcut</key>
+		<string>resolue</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>résolues</string>
+		<key>shortcut</key>
+		<string>resolues</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>résolument</string>
+		<key>shortcut</key>
+		<string>resolument</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>résolus</string>
+		<key>shortcut</key>
+		<string>resolus</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>résolut</string>
+		<key>shortcut</key>
+		<string>resolut</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>résultat</string>
 		<key>shortcut</key>
 		<string>resultat</string>

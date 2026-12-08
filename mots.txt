@@ -332,6 +332,12 @@ réponse
 réponses
 requête
 requêtes
+résolu
+résolue
+résolues
+résolument
+résolus
+résolut
 résultat
 résultats
 retombées
