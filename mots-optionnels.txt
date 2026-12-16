@@ -2,6 +2,7 @@
 # À installer seulement si vous n'écrivez pas (ou peu) en anglais sur cet appareil :
 # « meme » deviendra toujours « même ».
 # Un mot par ligne, avec ses accents, par ordre alphabétique du mot sans accent.
+# Forme rare d'un mot à deux formes : « téléphoné <- telephoné » (voir README.md, règle 3).
 âgée
 âgées
 âme
@@ -17,7 +18,9 @@ compréhension
 Corée
 coûter
 crème
+crémé <- cremé
 crèmes
+crémés <- cremés
 début
 débuts
 décider
@@ -138,6 +141,10 @@ soupçon
 soupçons
 spécial
 télé
+téléphone
+téléphoné <- telephoné
+téléphones
+téléphonés <- telephonés
 télés
 télévision
 télévisions

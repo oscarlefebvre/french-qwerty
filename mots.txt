@@ -1,6 +1,7 @@
 # Un mot par ligne, écrit AVEC ses accents.
 # Le raccourci sans accent est déduit automatiquement (« déjà » -> « deja »).
 # Ordre alphabétique du mot sans accent. Règles : voir README.md
+# Forme rare d'un mot à deux formes : « enquêté <- enqueté » (voir README.md, règle 3).
 accès
 activité
 activités
@@ -134,6 +135,10 @@ conçus
 connaître
 contrée
 contrées
+contrôle
+contrôlé <- controlé
+contrôles
+contrôlés <- controlés
 coordonnées
 corvée
 corvées
@@ -225,6 +230,10 @@ enchantées
 énorme
 énormément
 énormes
+enquête
+enquêté <- enqueté
+enquêtes
+enquêtés <- enquetés
 ensoleillée
 ensoleillées
 entièrement
@@ -238,9 +247,15 @@ envoyées
 époques
 épuisée
 épuisées
+équipe
+équipé <- equipé
+équipes
+équipés <- equipés
 espérer
 étage
+étagé <- etagé
 étages
+étagés <- etagés
 étaient
 étais
 était
@@ -252,6 +267,10 @@ espérer
 êtes
 étiez
 étions
+étoile
+étoilé <- etoilé
+étoiles
+étoilés <- etoilés
 étrange
 étranger
 étrangers
@@ -361,7 +380,9 @@ maître
 maîtres
 malgré
 manière
+maniéré <- maniére
 manières
+maniérés <- maniéres
 marée
 marées
 matière

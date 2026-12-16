@@ -37,15 +37,54 @@ def lire(chemin):
             yield numero, unicodedata.normalize("NFC", mot)
 
 
-def valider(nom, vus, exclus, anglais):
+def separer(ligne):
+    """« maniéré <- maniére » -> (« maniéré », « maniére ») ; « déjà » -> (« déjà », None)."""
+    if "<-" not in ligne:
+        return ligne, None
+    mot, tape = (morceau.strip() for morceau in ligne.split("<-", 1))
+    return mot, tape
+
+
+def valider_variante(ou, mot, tape, court, vus, mots_listes):
+    """Forme rare (« maniéré ») tapée avec un accent (« maniére ») : renvoie les erreurs."""
+    erreurs = []
+    if not tape or raccourci(tape) != court:
+        erreurs.append(f"{ou} : « {tape} » doit être « {mot} » avec des accents en moins")
+    elif tape == court:
+        erreurs.append(
+            f"{ou} : « {tape} » n'a aucun accent, il faut en garder au moins un "
+            f"(« {court} » est le raccourci de la forme courante)"
+        )
+    elif tape == mot:
+        erreurs.append(f"{ou} : « {tape} » est déjà le mot, rien à remplacer")
+    elif tape in mots_listes:
+        erreurs.append(f"{ou} : « {tape} » est un mot de la liste, il serait remplacé")
+    elif tape in vus:
+        erreurs.append(f"{ou} : même raccourci « {tape} » que {vus[tape]}")
+    if court not in vus:
+        erreurs.append(
+            f"{ou} : la forme courante (raccourci « {court} ») doit être listée juste avant"
+        )
+    return erreurs
+
+
+def valider(nom, vus, exclus, anglais, mots_listes):
     """`vus` (raccourci -> « mot » (fichier)) est partagé entre les listes."""
     erreurs, avertissements, entrees = [], [], []
     precedent = ""
-    for numero, mot in lire(ROOT / nom):
+    for numero, ligne in lire(ROOT / nom):
+        mot, tape = separer(ligne)
         court = raccourci(mot)
-        ou = f"{nom}:{numero} « {mot} »"
+        ou = f"{nom}:{numero} « {ligne} »"
         if not re.fullmatch(r"[a-z]+", court):
             erreurs.append(f"{ou} : un seul mot, lettres uniquement")
+            continue
+        if tape is not None:
+            erreurs += valider_variante(ou, mot, tape, court, vus, mots_listes)
+            if court < precedent:
+                erreurs.append(f"{ou} : à placer avant « {precedent} » (ordre alphabétique)")
+            vus.setdefault(tape, f"« {ligne} » ({nom})")
+            entrees.append({"phrase": mot, "shortcut": tape})
             continue
         if court == mot:
             erreurs.append(f"{ou} : le mot n'a pas d'accent, rien à remplacer")
@@ -75,10 +114,13 @@ def main():
     if DICO_ANGLAIS.exists():
         anglais = {m.lower() for m in DICO_ANGLAIS.read_text().split()}
 
+    mots_listes = {
+        separer(ligne)[0] for nom, _, _ in LISTES for _, ligne in lire(ROOT / nom)
+    }
     vus, resultats, erreurs = {}, [], []
     for nom, plist, verifier_anglais in LISTES:
         entrees, err, avertissements = valider(
-            nom, vus, exclus, anglais if verifier_anglais else set()
+            nom, vus, exclus, anglais if verifier_anglais else set(), mots_listes
         )
         for message in avertissements:
             print(f"attention : {message}")

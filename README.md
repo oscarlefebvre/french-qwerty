@@ -79,8 +79,21 @@ aussi en anglais. Un mot n'entre que s'il respecte les trois règles :
    C'est pour cela que la liste contient surtout des noms, des adverbes et des infinitifs,
    et très peu de verbes conjugués.
 
-Une forme concurrente très rare (« maniéré » face à « manière ») ne bloque pas un mot
-courant ; cela se discute au cas par cas.
+Exception : quand l'une des formes est nettement plus courante, le mot sans accent
+donne la forme courante, et la forme rare garde son propre raccourci. Il suffit de taper
+l'accent qui la distingue, les autres sont ajoutés automatiquement :
+
+| Vous tapez | macOS écrit |
+|---|---|
+| `maniere` | **manière** |
+| `maniére` | **maniéré** |
+| `enquete` | **enquête** |
+| `enqueté` | **enquêté** |
+| `equipe` | **équipe** |
+| `equipé` | **équipé** |
+
+Le raccourci de la forme rare (`maniére`) n'existe pas en français : il ne remplace
+jamais un mot que vous vouliez écrire. Ces exceptions se discutent au cas par cas.
 
 Les mots refusés pour les règles 2 et 3 sont conservés dans [`exclus.txt`](exclus.txt) avec leur raison, pour
 ne pas refaire le débat.
@@ -116,10 +129,19 @@ problème
 Si le mot existe en anglais sans accent, ajoutez-le plutôt à
 [`mots-optionnels.txt`](mots-optionnels.txt).
 
+Pour une forme rare (voir l'exception de la règle 3), ajoutez-la juste après la forme
+courante, suivie de `<-` et du raccourci, qui garde l'accent qui la distingue :
+
+```
+enquête
+enquêté <- enqueté
+```
+
 C'est tout : le raccourci sans accent (`probleme`) est déduit automatiquement, et les
 fichiers `.plist` sont régénérés après la fusion. Ne les modifiez pas à la main.
 
-Chaque proposition est vérifiée automatiquement (doublons, ordre, mots exclus). Les
+Chaque proposition est vérifiée automatiquement (doublons, ordre, mots exclus,
+raccourcis des formes rares). Les
 règles 1 à 3 sont vérifiées par un humain : dites-le dans votre proposition si vous
 avez un doute.
 
@@ -146,7 +168,9 @@ It is a community-maintained list of French words for the built-in macOS
   replacements are kept. It syncs to iPhone and iPad through iCloud.
 - **Safe for bilingual typing**: a word is only accepted if its unaccented form is
   not an English word, is not another French word, and has a single common accented
-  spelling. Words that collide with English (`meme`, `selection`, `hotel`) live in a
+  spelling. When one spelling is far more common, it wins and the rare one gets its own
+  shortcut with its distinguishing accent (`enquete` → enquête, `enqueté` → enquêté).
+  Words that collide with English (`meme`, `selection`, `hotel`) live in a
   separate opt-in file, [`french-qwerty-optionnel.plist`](french-qwerty-optionnel.plist),
   for people who rarely type English on that device.
 - **Contribute**: add one accented word per line to [`mots.txt`](mots.txt), or open an issue.
